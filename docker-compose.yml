@@ -1,0 +1,6 @@
+services:
+  web:
+    build:./app/app.py
+    flask:latest
+    port: "5001:80"
+
